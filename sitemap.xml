@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
-  <url>
-    <loc>https://doslednimonizem.org/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://doslednimonizem.org/Metafizika-doslednega-monizma-1-70.pdf</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://doslednimonizem.org/Metaphysics-of-Consistent-Monism-1-70.pdf</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://doslednimonizem.org/monizem_70.json</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://doslednimonizem.org/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://doslednimonizem.org/Metafizika-doslednega-monizma-1-70.pdf</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doslednimonizem.org/Metaphysics-of-Consistent-Monism-1-70.pdf</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doslednimonizem.org/monizem_70.json</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

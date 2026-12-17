@@ -1,0 +1,1728 @@
+{
+  "naslov": "Metafizika doslednega monizma (Algoritem §§ 1–70)",
+  "verzija": "1.0",
+  "paragrafi": [
+    {
+      "id": "§ 1",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "1. Enotnost bitnega",
+      "teza": "Bitno (svet) je enotna, nestvorena in neuničljiva celota vsega obstoječega, ki ima temelj svojega obstoja in gibanja izključno v sebi.",
+      "kljucni_pojmi": [
+        "bitno",
+        "celota",
+        "nestvorenost",
+        "neuničljivost",
+        "samovzročnost",
+        "causa sui"
+      ],
+      "prepovedane_predpostavke": [
+        "nadnaravni stvarnik",
+        "prvo gibalo",
+        "zunanji vzrok sveta",
+        "nastanek iz niča",
+        "konec sveta v nič",
+        "transcendentno počelo"
+      ],
+      "vzorci_krsitev": [
+        "ustvarjen iz niča",
+        "stvarnik sveta",
+        "prvo gibalo",
+        "zunaj vesolja",
+        "nadnaravni vzrok",
+        "absolutni nič"
+      ],
+      "refs": []
+    },
+    {
+      "id": "§ 2",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "1. Enotnost bitnega",
+      "teza": "Resnična enotnost sveta je v njegovi materialnosti.",
+      "kljucni_pojmi": [
+        "enotnost sveta",
+        "materialnost",
+        "substanca",
+        "objektivna realnost"
+      ],
+      "prepovedane_predpostavke": [
+        "več substanc",
+        "nematerialni svet",
+        "duhovna substanca",
+        "razcepljenost sveta"
+      ],
+      "vzorci_krsitev": [
+        "duhovni svet",
+        "nematerialna substanca",
+        "dva svetova",
+        "onkraj materije"
+      ],
+      "refs": [
+        "§ 1",
+        "§ 4"
+      ]
+    },
+    {
+      "id": "§ 3",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "1. Enotnost bitnega",
+      "teza": "Dosledni monizem zavrača tako substančni dualizem kot mehanični redukcionizem.",
+      "kljucni_pojmi": [
+        "monizem",
+        "protidualizem",
+        "protiredukcionizem",
+        "ravni organizacije"
+      ],
+      "prepovedane_predpostavke": [
+        "duša in telo kot ločeni substanci",
+        "zavest je le premikanje atomov",
+        "fizikalizem",
+        "biologizem"
+      ],
+      "vzorci_krsitev": [
+        "ločena duša",
+        "nesmrtna duša",
+        "zavest je samo kemija",
+        "zgolj mehanični",
+        "breztelesni duh"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 31"
+      ]
+    },
+    {
+      "id": "§ 4",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "2. Kategorija materije",
+      "teza": "Materija je filozofska kategorija za označevanje objektivne realnosti, ki obstaja neodvisno od človeške zavesti in jo ta zavest odraža.",
+      "kljucni_pojmi": [
+        "materija",
+        "objektivna realnost",
+        "neodvisnost od zavesti",
+        "odraz"
+      ],
+      "prepovedane_predpostavke": [
+        "svet obstaja le v zavesti",
+        "esse est percipi",
+        "materija je izginila",
+        "materija je le masa"
+      ],
+      "vzorci_krsitev": [
+        "obstaja le v umu",
+        "vse je le občutek",
+        "materija je izginila",
+        "svet je iluzija zavesti",
+        "subjektivna konstrukcija sveta"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 21"
+      ]
+    },
+    {
+      "id": "§ 5",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "2. Kategorija materije",
+      "teza": "Filozofskega pojma materije ne smemo zamenjevati s posebnimi znanstvenimi predstavami o zgradbi snovi.",
+      "kljucni_pojmi": [
+        "filozofski pojem materije",
+        "zgradba snovi",
+        "zgodovinska pogojenost znanja"
+      ],
+      "prepovedane_predpostavke": [
+        "enačenje materije z maso",
+        "konec materializma ob novih fizikalnih odkritjih"
+      ],
+      "vzorci_krsitev": [
+        "ker ni mase, ni materije",
+        "kvantna fizika je ovrgla materijo",
+        "materija se je spremenila v čisto energijo brez snovi"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 52"
+      ]
+    },
+    {
+      "id": "§ 6",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "2. Kategorija materije",
+      "teza": "Materija je neizčrpna v globino in širino.",
+      "kljucni_pojmi": [
+        "neizčrpnost materije",
+        "neskončnost struktur",
+        "nedokončnost deljenja"
+      ],
+      "prepovedane_predpostavke": [
+        "absolutno zadnji nedeljivi pradelec",
+        "končna meja vesolja",
+        "izčrpanost narave"
+      ],
+      "vzorci_krsitev": [
+        "zadnji nedeljivi delec",
+        "absolutno osnovni gradnik",
+        "konec znanosti",
+        "dokončna meja narave"
+      ],
+      "refs": [
+        "§ 5",
+        "§ 52"
+      ]
+    },
+    {
+      "id": "§ 7",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "3. Temeljne oblike bivanja materije",
+      "teza": "Gibanje je notranji, neločljivi način bivanja materije.",
+      "kljucni_pojmi": [
+        "gibanje",
+        "način bivanja",
+        "samodejavnost",
+        "sprememba"
+      ],
+      "prepovedane_predpostavke": [
+        "mrtva nepremična materija",
+        "gibanje brez materije",
+        "čista energija brez nosilca"
+      ],
+      "vzorci_krsitev": [
+        "mrtva materija",
+        "nepremična substanca",
+        "čista energija brez materije",
+        "gibanje zunaj materije"
+      ],
+      "refs": [
+        "§ 1",
+        "§ 4"
+      ]
+    },
+    {
+      "id": "§ 8",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "3. Temeljne oblike bivanja materije",
+      "teza": "Mirovanje je le relativen, začasen trenutek znotraj absolutnega gibanja.",
+      "kljucni_pojmi": [
+        "relativno mirovanje",
+        "absolutno gibanje",
+        "ravnotežje"
+      ],
+      "prepovedane_predpostavke": [
+        "absolutno mirovanje",
+        "večna nespremenljivost stvari",
+        "toplotna smrt vesolja"
+      ],
+      "vzorci_krsitev": [
+        "absolutno mirovanje",
+        "večno nespremenljivo",
+        "popoln zastoj",
+        "konec vsega gibanja"
+      ],
+      "refs": [
+        "§ 7",
+        "§ 30"
+      ]
+    },
+    {
+      "id": "§ 9",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "3. Temeljne oblike bivanja materije",
+      "teza": "Prostor in čas sta objektivni, univerzalni obliki bivanja gibajoče se materije.",
+      "kljucni_pojmi": [
+        "prostor",
+        "čas",
+        "objektivnost",
+        "razsežnost",
+        "trajanje"
+      ],
+      "prepovedane_predpostavke": [
+        "prazen absolutni prostor brez materije",
+        "čas kot subjektivna oblika zrenja",
+        "iluzija časa"
+      ],
+      "vzorci_krsitev": [
+        "čas ne obstaja",
+        "prostor je le v zavesti",
+        "prazen prostor brez materije",
+        "subjektivni čas"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 7"
+      ]
+    },
+    {
+      "id": "§ 10",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "3. Temeljne oblike bivanja materije",
+      "teza": "Materija, gibanje, prostor in čas tvorijo nerazdružljivo enotnost.",
+      "kljucni_pojmi": [
+        "enotnost",
+        "materija",
+        "gibanje",
+        "prostor",
+        "čas"
+      ],
+      "prepovedane_predpostavke": [
+        "bivanje zunaj prostora in časa",
+        "brezčasno bitje",
+        "brezprostorska substanca"
+      ],
+      "vzorci_krsitev": [
+        "zunaj prostora in časa",
+        "brezčasno bitje",
+        "onkraj časa",
+        "brezprostorski duh"
+      ],
+      "refs": [
+        "§ 7",
+        "§ 9"
+      ]
+    },
+    {
+      "id": "§ 11",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Vsi predmeti in pojavi v svetu tvorijo enoten, organsko povezan sistem medsebojne odvisnosti.",
+      "kljucni_pojmi": [
+        "splošna povezanost",
+        "medsebojna odvisnost",
+        "sistem",
+        "celota"
+      ],
+      "prepovedane_predpostavke": [
+        "absolutno izoliran pojav",
+        "stvar zunaj vseh odnosov"
+      ],
+      "vzorci_krsitev": [
+        "popolnoma neodvisen pojav",
+        "izolirano od vsega",
+        "brez kakršne koli zveze"
+      ],
+      "refs": [
+        "§ 1",
+        "§ 2"
+      ]
+    },
+    {
+      "id": "§ 12",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Univerzalno medsebojno učinkovanje je temeljna oblika povezanosti gibajoče se materije.",
+      "kljucni_pojmi": [
+        "medsebojno učinkovanje",
+        "povratni učinek",
+        "vzajemnost"
+      ],
+      "prepovedane_predpostavke": [
+        "izključno enosmerno delovanje brez povratnega učinka"
+      ],
+      "vzorci_krsitev": [
+        "brez povratnega vpliva",
+        "enosmerno brez odziva"
+      ],
+      "refs": [
+        "§ 7",
+        "§ 11"
+      ]
+    },
+    {
+      "id": "§ 13",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Vzročnost (kavzalnost) je notranji, genetski člen univerzalnega medsebojnega učinkovanja.",
+      "kljucni_pojmi": [
+        "vzročnost",
+        "kavzalnost",
+        "vzrok",
+        "posledica"
+      ],
+      "prepovedane_predpostavke": [
+        "brezvzročni dogodek",
+        "vzročnost je le psihološka navada",
+        "čudež brez vzroka"
+      ],
+      "vzorci_krsitev": [
+        "brez vsakega vzroka",
+        "čudež",
+        "vzročnost je le navada",
+        "brezvzročno nastajanje"
+      ],
+      "refs": [
+        "§ 12"
+      ]
+    },
+    {
+      "id": "§ 14",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Objektivna zakonitost je bistvena, notranja, ponavljajoča se in nujna povezanost pojavov.",
+      "kljucni_pojmi": [
+        "zakonitost",
+        "objektivni zakon",
+        "nujna povezanost"
+      ],
+      "prepovedane_predpostavke": [
+        "naravi vsiljeni zunanji zakoni",
+        "zakoni so le subjektivna konvencija",
+        "kaos brez zakonov"
+      ],
+      "vzorci_krsitev": [
+        "zakoni so le človeški izum",
+        "v zgodovini ni zakonitosti",
+        "čisti kaos brez pravil"
+      ],
+      "refs": [
+        "§ 11",
+        "§ 13"
+      ]
+    },
+    {
+      "id": "§ 15",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Nujnost in slučajnost sta objektivni, medsebojno prepleteni kategoriji determinizma.",
+      "kljucni_pojmi": [
+        "nujnost",
+        "slučajnost",
+        "determinizem"
+      ],
+      "prepovedane_predpostavke": [
+        "slučajnost je le naše nepoznavanje vzrokov",
+        "vse je zgolj naključje"
+      ],
+      "vzorci_krsitev": [
+        "slučajnost ne obstaja",
+        "vse je slepo naključje",
+        "naključje brez vzroka"
+      ],
+      "refs": [
+        "§ 13",
+        "§ 14"
+      ]
+    },
+    {
+      "id": "§ 16",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Nujnost si utira pot skozi množico slučajnosti.",
+      "kljucni_pojmi": [
+        "tendenca",
+        "statistična zakonitost",
+        "prebijanje nujnosti skozi slučajnost"
+      ],
+      "prepovedane_predpostavke": [
+        "zakon deluje brez izjem in odklonov",
+        "osebnost sama ustvarja tok zgodovine"
+      ],
+      "vzorci_krsitev": [
+        "veliki ljudje sami krojijo zgodovino",
+        "zakon brez kakršnih koli odklonov"
+      ],
+      "refs": [
+        "§ 14",
+        "§ 15"
+      ]
+    },
+    {
+      "id": "§ 17",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Dosledni determinizem zavrača tako mehanični fatalizem kot indeterminizem.",
+      "kljucni_pojmi": [
+        "dosledni determinizem",
+        "protifatalizem",
+        "protiindeterminizem"
+      ],
+      "prepovedane_predpostavke": [
+        "slepa usoda",
+        "vnaprejšnja predestinacija",
+        "absolutno svobodna brezvzročna volja"
+      ],
+      "vzorci_krsitev": [
+        "vse je zapisano v usodi",
+        "predestinacija",
+        "človek je le nemočna igračka usode",
+        "brezvzročna svobodna volja"
+      ],
+      "refs": [
+        "§ 14",
+        "§ 15"
+      ]
+    },
+    {
+      "id": "§ 18",
+      "del": "I. Ontologija doslednega monizma",
+      "poglavje": "4. Splošna povezanost in determinizem",
+      "teza": "Svoboda ni odsotnost nujnosti, temveč spoznana in v praksi uresničena nujnost.",
+      "kljucni_pojmi": [
+        "svoboda",
+        "spoznana nujnost",
+        "praksa"
+      ],
+      "prepovedane_predpostavke": [
+        "svoboda kot neodvisnost od naravnih in družbenih zakonov"
+      ],
+      "vzorci_krsitev": [
+        "svoboda je delati kar koli brez zakonov",
+        "popolna neodvisnost od nujnosti"
+      ],
+      "refs": [
+        "§ 14",
+        "§ 17"
+      ]
+    },
+    {
+      "id": "§ 19",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "1. Ontološki status zavesti",
+      "teza": "Zavest ni samostojna substanca, temveč najvišja sistemska lastnost visoko organizirane materije.",
+      "kljucni_pojmi": [
+        "zavest",
+        "visoko organizirana materija",
+        "možgani",
+        "sistemska lastnost"
+      ],
+      "prepovedane_predpostavke": [
+        "zavest brez možganov",
+        "panpsihizem",
+        "vse snovi imajo zavest"
+      ],
+      "vzorci_krsitev": [
+        "zavest brez možganov",
+        "vesolje ima zavest",
+        "atomi imajo zavest",
+        "breztelesna zavest"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 3"
+      ]
+    },
+    {
+      "id": "§ 20",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "1. Ontološki status zavesti",
+      "teza": "Idealno je nematerialna lastnost materialnega sistema, ne pa samostojno bitje.",
+      "kljucni_pojmi": [
+        "idealno",
+        "subjektivna podoba",
+        "nematerialno"
+      ],
+      "prepovedane_predpostavke": [
+        "svet čistih idej zunaj možganov",
+        "misel je snovni izloček"
+      ],
+      "vzorci_krsitev": [
+        "svet čistih idej",
+        "ideje obstajajo same zase",
+        "misel je snov"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 19"
+      ]
+    },
+    {
+      "id": "§ 21",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "1. Ontološki status zavesti",
+      "teza": "Materialno je prvotno, idealno (zavest) pa je drugotno.",
+      "kljucni_pojmi": [
+        "prvotnost materije",
+        "drugotnost zavesti"
+      ],
+      "prepovedane_predpostavke": [
+        "duh ustvarja materijo",
+        "zavest je prvotna",
+        "svet je produkt misli"
+      ],
+      "vzorci_krsitev": [
+        "zavest ustvarja resničnost",
+        "misel je prvotna",
+        "duh je pred materijo",
+        "svet je izraz absolutnega duha"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 19",
+        "§ 20"
+      ]
+    },
+    {
+      "id": "§ 22",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "2. Odraz kot splošna lastnost materije in aktivnost zavesti",
+      "teza": "Zavest je najvišja oblika odražanja, ki je kot splošna lastnost lastna vsej materiji.",
+      "kljucni_pojmi": [
+        "odražanje",
+        "dražljivost",
+        "občutljivost",
+        "evolucija odraza"
+      ],
+      "prepovedane_predpostavke": [
+        "nepremostljiv prepad med neživo naravo in zavestjo"
+      ],
+      "vzorci_krsitev": [
+        "zavest nima nobene zveze z neživo naravo",
+        "čudežni nastanek zavesti"
+      ],
+      "refs": [
+        "§ 6",
+        "§ 12"
+      ]
+    },
+    {
+      "id": "§ 23",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "2. Odraz kot splošna lastnost materije in aktivnost zavesti",
+      "teza": "Subjektivna oblika in objektivna vsebina zavesti tvorita dialektično enotnost.",
+      "kljucni_pojmi": [
+        "subjektivna oblika",
+        "objektivna vsebina",
+        "enotnost"
+      ],
+      "prepovedane_predpostavke": [
+        "občutki so le simboli brez podobnosti s stvarnostjo",
+        "hieroglifizem"
+      ],
+      "vzorci_krsitev": [
+        "občutki so le dogovorjeni znaki",
+        "vse spoznanje je le subjektivno"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 20"
+      ]
+    },
+    {
+      "id": "§ 24",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "2. Odraz kot splošna lastnost materije in aktivnost zavesti",
+      "teza": "Zavest ni pasivno zrcaljenje sveta, temveč dejavno, ustvarjalno predelovanje vtisov.",
+      "kljucni_pojmi": [
+        "aktivnost zavesti",
+        "ustvarjalnost",
+        "ciljno načrtovanje"
+      ],
+      "prepovedane_predpostavke": [
+        "pasivno zrcaljenje",
+        "kontemplativni materializem"
+      ],
+      "vzorci_krsitev": [
+        "um je zgolj pasivno ogledalo",
+        "zavest nima nobene dejavne vloge"
+      ],
+      "refs": [
+        "§ 18",
+        "§ 20"
+      ]
+    },
+    {
+      "id": "§ 25",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "3. Družbena bit, delo in jezik",
+      "teza": "Človeška zavest je od samega začetka družbeni in zgodovinski produkt.",
+      "kljucni_pojmi": [
+        "družbeni produkt",
+        "delo",
+        "orodje",
+        "antropogeneza"
+      ],
+      "prepovedane_predpostavke": [
+        "izolirani posameznik razvije razum sam",
+        "človeška narava je večno nespremenljiva"
+      ],
+      "vzorci_krsitev": [
+        "večna nespremenljiva človeška narava",
+        "posameznik zunaj družbe"
+      ],
+      "refs": [
+        "§ 19",
+        "§ 24"
+      ]
+    },
+    {
+      "id": "§ 26",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "3. Družbena bit, delo in jezik",
+      "teza": "Jezik je neposredna materialna resničnost misli.",
+      "kljucni_pojmi": [
+        "jezik",
+        "materialna resničnost misli",
+        "znak",
+        "pomen"
+      ],
+      "prepovedane_predpostavke": [
+        "čista misel brez jezika",
+        "jezik kot samozadostna igra brez stika s stvarnostjo"
+      ],
+      "vzorci_krsitev": [
+        "čista misel brez besed",
+        "jezik ne odraža resničnosti",
+        "jezik ustvarja svet"
+      ],
+      "refs": [
+        "§ 20",
+        "§ 25"
+      ]
+    },
+    {
+      "id": "§ 27",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "3. Družbena bit, delo in jezik",
+      "teza": "Družbena bit določa družbeno zavest.",
+      "kljucni_pojmi": [
+        "družbena bit",
+        "družbena zavest",
+        "način proizvodnje"
+      ],
+      "prepovedane_predpostavke": [
+        "ideje same po sebi poganjajo zgodovino",
+        "zavest določa materialno življenje"
+      ],
+      "vzorci_krsitev": [
+        "ideje vladajo svetu",
+        "zavest določa družbeno bit",
+        "zgodovina je le zgodovina idej"
+      ],
+      "refs": [
+        "§ 21",
+        "§ 25"
+      ]
+    },
+    {
+      "id": "§ 28",
+      "del": "II. Monizem materije in zavesti",
+      "poglavje": "3. Družbena bit, delo in jezik",
+      "teza": "Družbena zavest ima relativno samostojnost in povratno učinkuje na družbeno bit.",
+      "kljucni_pojmi": [
+        "relativna samostojnost",
+        "povratno učinkovanje",
+        "materialna sila idej"
+      ],
+      "prepovedane_predpostavke": [
+        "ekonomski fatalizem",
+        "ideje nimajo vpliva na družbo"
+      ],
+      "vzorci_krsitev": [
+        "ideje ne morejo ničesar spremeniti",
+        "gospodarstvo samodejno uredi vse brez zavestnega boja"
+      ],
+      "refs": [
+        "§ 12",
+        "§ 24",
+        "§ 27"
+      ]
+    },
+    {
+      "id": "§ 29",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "1. Kakovost, količina in mera",
+      "teza": "Vsak predmet je enotnost notranje kakovostne in zunanje količinske opredeljenosti.",
+      "kljucni_pojmi": [
+        "kakovost",
+        "količina",
+        "enotnost"
+      ],
+      "prepovedane_predpostavke": [
+        "vse razlike so zgolj količinske",
+        "čista kakovost brez količine"
+      ],
+      "vzorci_krsitev": [
+        "vse je le količina",
+        "ni kakovostnih razlik"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 7"
+      ]
+    },
+    {
+      "id": "§ 30",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "1. Kakovost, količina in mera",
+      "teza": "Mera je dialektična enotnost kakovosti in količine.",
+      "kljucni_pojmi": [
+        "mera",
+        "kritična točka",
+        "razpon"
+      ],
+      "prepovedane_predpostavke": [
+        "neomejena rast brez spremembe kakovosti"
+      ],
+      "vzorci_krsitev": [
+        "neskončna rast iste oblike",
+        "brez kritične meje"
+      ],
+      "refs": [
+        "§ 29"
+      ]
+    },
+    {
+      "id": "§ 31",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "1. Kakovost, količina in mera",
+      "teza": "Prehajanje količinskih sprememb v kakovostne je temeljni zakon nastajanja novega.",
+      "kljucni_pojmi": [
+        "prehod količine v kakovost",
+        "nastajanje novega"
+      ],
+      "prepovedane_predpostavke": [
+        "razvoj je le preprosto povečevanje ali zmanjševanje brez novih kakovosti"
+      ],
+      "vzorci_krsitev": [
+        "nič novega pod soncem",
+        "razvoj je le rast brez preobrazbe"
+      ],
+      "refs": [
+        "§ 7",
+        "§ 29",
+        "§ 30"
+      ]
+    },
+    {
+      "id": "§ 32",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "1. Kakovost, količina in mera",
+      "teza": "Skok je zakonito pretrganje postopnosti in nujni trenutek prehoda k novi kakovosti.",
+      "kljucni_pojmi": [
+        "skok",
+        "pretrganje postopnosti",
+        "evolucija",
+        "revolucija"
+      ],
+      "prepovedane_predpostavke": [
+        "narava ne dela skokov",
+        "samo počasne reforme brez preloma",
+        "skok brez predhodne priprave"
+      ],
+      "vzorci_krsitev": [
+        "narava ne dela skokov",
+        "brez prelomov",
+        "samo postopne reforme"
+      ],
+      "refs": [
+        "§ 30",
+        "§ 31"
+      ]
+    },
+    {
+      "id": "§ 33",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "2. Enotnost in boj nasprotij",
+      "teza": "Notranje protislovje je najgloblji vir vsega samogibanja in razvoja.",
+      "kljucni_pojmi": [
+        "notranje protislovje",
+        "enotnost nasprotij",
+        "samogibanje"
+      ],
+      "prepovedane_predpostavke": [
+        "protislovje je le miselna napaka",
+        "stvari so brez notranjih protislovij"
+      ],
+      "vzorci_krsitev": [
+        "v resničnosti ni protislovij",
+        "protislovje je le napaka v logiki",
+        "popolna notranja harmonija brez napetosti"
+      ],
+      "refs": [
+        "§ 1",
+        "§ 7",
+        "§ 12"
+      ]
+    },
+    {
+      "id": "§ 34",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "2. Enotnost in boj nasprotij",
+      "teza": "Enotnost nasprotij je relativna in začasna, boj nasprotij pa je absoluten.",
+      "kljucni_pojmi": [
+        "relativna enotnost",
+        "absolutni boj nasprotij",
+        "razdvojitev enotnega"
+      ],
+      "prepovedane_predpostavke": [
+        "večna sprava nasprotij",
+        "izglajevanje protislovij namesto razrešitve"
+      ],
+      "vzorci_krsitev": [
+        "večna harmonija nasprotij",
+        "sprava med starim in novim brez boja"
+      ],
+      "refs": [
+        "§ 8",
+        "§ 33"
+      ]
+    },
+    {
+      "id": "§ 35",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "2. Enotnost in boj nasprotij",
+      "teza": "Notranja protislovja so odločilna gonilna sila razvoja v primerjavi z zunanjimi nasprotji.",
+      "kljucni_pojmi": [
+        "notranja protislovja",
+        "zunanja nasprotja",
+        "samorazvoj"
+      ],
+      "prepovedane_predpostavke": [
+        "teorija zunanjega ravnotežja",
+        "razvoj poganjajo izključno zunanji vplivi"
+      ],
+      "vzorci_krsitev": [
+        "le zunanje ravnotežje",
+        "vse spremembe prihajajo le od zunaj"
+      ],
+      "refs": [
+        "§ 1",
+        "§ 12",
+        "§ 33"
+      ]
+    },
+    {
+      "id": "§ 36",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "2. Enotnost in boj nasprotij",
+      "teza": "Oblika razreševanja protislovij je odvisna od njihove narave (antagonistična proti neantagonističnim).",
+      "kljucni_pojmi": [
+        "antagonistična protislovja",
+        "neantagonistična protislovja"
+      ],
+      "prepovedane_predpostavke": [
+        "vsa protislovja so enaka",
+        "konec vseh protislovij v družbi"
+      ],
+      "vzorci_krsitev": [
+        "popoln konec vseh protislovij",
+        "med razredi ni nepomirljivih nasprotij"
+      ],
+      "refs": [
+        "§ 34"
+      ]
+    },
+    {
+      "id": "§ 37",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "3. Dialektična negacija in smer razvoja",
+      "teza": "Dialektična negacija ni golo uničenje, temveč ohranitev pozitivnega na višji ravni.",
+      "kljucni_pojmi": [
+        "dialektična negacija",
+        "aufheben",
+        "ohranitev pozitivnega"
+      ],
+      "prepovedane_predpostavke": [
+        "nihilistično rušenje vsega preteklega",
+        "golo uničenje brez kontinuitete"
+      ],
+      "vzorci_krsitev": [
+        "treba je uničiti vso preteklost",
+        "začeti povsem iz nič brez dediščine"
+      ],
+      "refs": [
+        "§ 31",
+        "§ 34"
+      ]
+    },
+    {
+      "id": "§ 38",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "3. Dialektična negacija in smer razvoja",
+      "teza": "Negacija negacije določa napredujočo, spiralno smer razvoja.",
+      "kljucni_pojmi": [
+        "negacija negacije",
+        "spirala",
+        "napredek",
+        "od nižjega k višjemu"
+      ],
+      "prepovedane_predpostavke": [
+        "večno kroženje istega",
+        "zgodovina je brez smeri ali nazaduje v barbarstvo"
+      ],
+      "vzorci_krsitev": [
+        "večno vračanje enakega",
+        "zgodovina se vrti v krogu",
+        "napredek ne obstaja"
+      ],
+      "refs": [
+        "§ 32",
+        "§ 37"
+      ]
+    },
+    {
+      "id": "§ 39",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "4. Kategorije strukture in uresničitve",
+      "teza": "Bistvo in pojav tvorita dialektično enotnost notranjega in zunanjega.",
+      "kljucni_pojmi": [
+        "bistvo",
+        "pojav",
+        "videz"
+      ],
+      "prepovedane_predpostavke": [
+        "nespoznatno bistvo onkraj pojavov",
+        "obstaja le površinski videz brez bistva"
+      ],
+      "vzorci_krsitev": [
+        "bistvo je nespoznatno",
+        "obstaja le videz",
+        "kar vidimo, je celotno bistvo"
+      ],
+      "refs": [
+        "§ 11",
+        "§ 14"
+      ]
+    },
+    {
+      "id": "§ 40",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "4. Kategorije strukture in uresničitve",
+      "teza": "Vsebina določa obliko, oblika pa organizira in povratno učinkuje na vsebino.",
+      "kljucni_pojmi": [
+        "vsebina",
+        "oblika",
+        "nova vsebina in stara oblika"
+      ],
+      "prepovedane_predpostavke": [
+        "oblika je pomembnejša od vsebine",
+        "oblika brez vsebine"
+      ],
+      "vzorci_krsitev": [
+        "oblika je vse",
+        "vsebina ni pomembna",
+        "večna nespremenljiva oblika"
+      ],
+      "refs": [
+        "§ 12",
+        "§ 30"
+      ]
+    },
+    {
+      "id": "§ 41",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "4. Kategorije strukture in uresničitve",
+      "teza": "Možnost in stvarnost sta stopnji uresničevanja zakonitega razvoja.",
+      "kljucni_pojmi": [
+        "možnost",
+        "stvarnost",
+        "realna možnost",
+        "formalna možnost"
+      ],
+      "prepovedane_predpostavke": [
+        "zamenjevanje možnosti z že uresničeno stvarnostjo",
+        "utopizem brez pogojev"
+      ],
+      "vzorci_krsitev": [
+        "kar je možno, se bo zgodilo samo od sebe",
+        "vse je mogoče brez pogojev"
+      ],
+      "refs": [
+        "§ 14",
+        "§ 15"
+      ]
+    },
+    {
+      "id": "§ 42",
+      "del": "III. Dialektična ontologija",
+      "poglavje": "4. Kategorije strukture in uresničitve",
+      "teza": "Posamezno, posebno in splošno so objektivno povezani v vsaki stvari.",
+      "kljucni_pojmi": [
+        "posamezno",
+        "posebno",
+        "splošno"
+      ],
+      "prepovedane_predpostavke": [
+        "splošni pojmi so le prazna imena",
+        "splošno obstaja ločeno pred stvarmi"
+      ],
+      "vzorci_krsitev": [
+        "splošno je le prazna beseda",
+        "univerzalije obstajajo pred stvarmi"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 11",
+        "§ 16"
+      ]
+    },
+    {
+      "id": "§ 43",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "1. Enotnost ontologije, logike in teorije spoznanja",
+      "teza": "Svet in njegove zakonitosti so v celoti spoznatni.",
+      "kljucni_pojmi": [
+        "spoznatnost sveta",
+        "protiagnosticizem"
+      ],
+      "prepovedane_predpostavke": [
+        "stvar sama na sebi je nespoznatna",
+        "človeški um ne more spoznati bistva sveta",
+        "ignorabimus"
+      ],
+      "vzorci_krsitev": [
+        "nikoli ne bomo vedeli",
+        "svet je nespoznaten",
+        "stvar na sebi je nedosegljiva",
+        "človeški razum je nemočen"
+      ],
+      "refs": [
+        "§ 2",
+        "§ 4",
+        "§ 22"
+      ]
+    },
+    {
+      "id": "§ 44",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "1. Enotnost ontologije, logike in teorije spoznanja",
+      "teza": "Dialektika, logika in teorija spoznanja so v doslednem monizmu enotne.",
+      "kljucni_pojmi": [
+        "enotnost dialektike, logike in gnoseologije",
+        "objektivna in subjektivna dialektika"
+      ],
+      "prepovedane_predpostavke": [
+        "aprioristične kategorije razuma brez izkustva",
+        "logika je ločena od stvarnosti"
+      ],
+      "vzorci_krsitev": [
+        "prirojene kategorije razuma",
+        "logika nima zveze s stvarnostjo"
+      ],
+      "refs": [
+        "§ 14",
+        "§ 23",
+        "§ 33"
+      ]
+    },
+    {
+      "id": "§ 45",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "1. Enotnost ontologije, logike in teorije spoznanja",
+      "teza": "Dialektična elastičnost pojmov je nujni pogoj za ustrezno odražanje gibajoče se stvarnosti.",
+      "kljucni_pojmi": [
+        "elastičnost pojmov",
+        "gibljivost kategorij",
+        "protidogmatizem"
+      ],
+      "prepovedane_predpostavke": [
+        "togi, večno nespremenljivi pojmi",
+        "dogmatizem"
+      ],
+      "vzorci_krsitev": [
+        "nespremenljive dogme",
+        "enkrat za vselej dani pojmi"
+      ],
+      "refs": [
+        "§ 7",
+        "§ 33",
+        "§ 44"
+      ]
+    },
+    {
+      "id": "§ 46",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "2. Dialektični spoznavni lok",
+      "teza": "Spoznavanje poteka po zakoniti poti od živega opazovanja k abstraktnemu mišljenju in od njega k praksi.",
+      "kljucni_pojmi": [
+        "spoznavna pot",
+        "živo opazovanje",
+        "abstraktno mišljenje",
+        "praksa"
+      ],
+      "prepovedane_predpostavke": [
+        "spoznanje brez izkustva",
+        "spoznanje brez mišljenja"
+      ],
+      "vzorci_krsitev": [
+        "čisto umovanje brez izkustva",
+        "zgolj golo zbiranje dejstev brez teorije"
+      ],
+      "refs": [
+        "§ 22",
+        "§ 24",
+        "§ 39"
+      ]
+    },
+    {
+      "id": "§ 47",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "2. Dialektični spoznavni lok",
+      "teza": "Čutno spoznavanje je nujno izhodišče vsakega znanja.",
+      "kljucni_pojmi": [
+        "čutno spoznavanje",
+        "občutek",
+        "zaznava",
+        "predstava"
+      ],
+      "prepovedane_predpostavke": [
+        "čutila nas vedno varajo",
+        "čutno spoznanje je nevredno"
+      ],
+      "vzorci_krsitev": [
+        "čutila nas varajo",
+        "čutni svet je prevara"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 22",
+        "§ 46"
+      ]
+    },
+    {
+      "id": "§ 48",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "2. Dialektični spoznavni lok",
+      "teza": "Abstraktno (logično) mišljenje s kakovostnim skokom prodre od pojava k bistvu.",
+      "kljucni_pojmi": [
+        "abstraktno mišljenje",
+        "pojem",
+        "sodba",
+        "sklep",
+        "abstrakcija"
+      ],
+      "prepovedane_predpostavke": [
+        "abstrakcija oddaljuje od resnice",
+        "znanost naj bo le opisovanje neposrednih občutkov"
+      ],
+      "vzorci_krsitev": [
+        "abstrakcije potvarjajo resničnost",
+        "znanost naj le opisuje videz"
+      ],
+      "refs": [
+        "§ 32",
+        "§ 39",
+        "§ 47"
+      ]
+    },
+    {
+      "id": "§ 49",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "2. Dialektični spoznavni lok",
+      "teza": "Analiza in sinteza ter indukcija in dedukcija delujejo v spoznavanju kot nerazdružljivi enotnosti nasprotij.",
+      "kljucni_pojmi": [
+        "analiza",
+        "sinteza",
+        "indukcija",
+        "dedukcija"
+      ],
+      "prepovedane_predpostavke": [
+        "čisti induktivizem brez hipotez",
+        "čisti deduktivizem brez dejstev"
+      ],
+      "vzorci_krsitev": [
+        "dejstva govorijo sama zase brez teorije",
+        "čista dedukcija brez preverjanja v dejstvih"
+      ],
+      "refs": [
+        "§ 33",
+        "§ 48"
+      ]
+    },
+    {
+      "id": "§ 50",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "2. Dialektični spoznavni lok",
+      "teza": "Logični potek spoznavanja je popravljeni odraz zgodovinskega razvoja predmeta.",
+      "kljucni_pojmi": [
+        "logično",
+        "zgodovinsko",
+        "enotnost logičnega in zgodovinskega"
+      ],
+      "prepovedane_predpostavke": [
+        "ločitev teorije od zgodovinskega razvoja predmeta"
+      ],
+      "vzorci_krsitev": [
+        "zgodovina nima zveze z logiko sistema"
+      ],
+      "refs": [
+        "§ 38",
+        "§ 44",
+        "§ 49"
+      ]
+    },
+    {
+      "id": "§ 51",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "3. Resnica in praksa",
+      "teza": "Objektivna resnica je tista vsebina naših predstav in pojmov, ki pravilno odraža od subjekta neodvisno stvarnost.",
+      "kljucni_pojmi": [
+        "objektivna resnica",
+        "ujemanje s stvarnostjo"
+      ],
+      "prepovedane_predpostavke": [
+        "resnica je stvar okusa ali dogovora",
+        "resnično je zgolj tisto, kar je koristno (pragmatizem)",
+        "vsak ima svojo resnico"
+      ],
+      "vzorci_krsitev": [
+        "vsak ima svojo resnico",
+        "resnica ne obstaja",
+        "resnično je kar koristi",
+        "resnica je le družbeni dogovor"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 23"
+      ]
+    },
+    {
+      "id": "§ 52",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "3. Resnica in praksa",
+      "teza": "Absolutna in relativna resnica tvorita dialektično enotnost v zgodovinskem procesu spoznavanja.",
+      "kljucni_pojmi": [
+        "absolutna resnica",
+        "relativna resnica",
+        "približevanje resnici"
+      ],
+      "prepovedane_predpostavke": [
+        "skrajni relativizem",
+        "dokončna resnica poslednje instance"
+      ],
+      "vzorci_krsitev": [
+        "vse je relativno, zato ni resnice",
+        "dokončna absolutna resnica brez dopolnitev"
+      ],
+      "refs": [
+        "§ 6",
+        "§ 38",
+        "§ 51"
+      ]
+    },
+    {
+      "id": "§ 53",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "3. Resnica in praksa",
+      "teza": "Družbena praksa je ontološki temelj spoznanja in vrhovno merilo resnice.",
+      "kljucni_pojmi": [
+        "družbena praksa",
+        "merilo resnice",
+        "enotnost teorije in prakse"
+      ],
+      "prepovedane_predpostavke": [
+        "merilo resnice je zgolj notranja jasnost misli",
+        "čista teorija brez prakse"
+      ],
+      "vzorci_krsitev": [
+        "praksa ne dokazuje ničesar",
+        "merilo resnice je le jasnost misli"
+      ],
+      "refs": [
+        "§ 18",
+        "§ 24",
+        "§ 25",
+        "§ 46"
+      ]
+    },
+    {
+      "id": "§ 54",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "3. Resnica in praksa",
+      "teza": "Merilo prakse je hkrati absolutno in relativno; teorija in praksa sta v nenehnem vzajemnem oplajanju.",
+      "kljucni_pojmi": [
+        "absolutnost in relativnost prakse",
+        "kritika in samokritika"
+      ],
+      "prepovedane_predpostavke": [
+        "teorija brez prakse",
+        "praksa brez teorije",
+        "zavračanje kritike"
+      ],
+      "vzorci_krsitev": [
+        "teorija ne potrebuje prakse",
+        "praksa ne potrebuje teorije"
+      ],
+      "refs": [
+        "§ 28",
+        "§ 52",
+        "§ 53"
+      ]
+    },
+    {
+      "id": "§ 55",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "4. Metodološka načela in razmejitev od zablod",
+      "teza": "Resnica je vedno konkretna, ker so vsi pojavi pogojeni s konkretnim prostorom, časom in zgodovinskimi razmerami.",
+      "kljucni_pojmi": [
+        "konkretnost resnice",
+        "historizem",
+        "pogoji, kraj in čas"
+      ],
+      "prepovedane_predpostavke": [
+        "nadčasovne abstraktne formule za vse razmere"
+      ],
+      "vzorci_krsitev": [
+        "velja vedno in povsod ne glede na razmere",
+        "nadčasovna resnica zunaj zgodovine"
+      ],
+      "refs": [
+        "§ 9",
+        "§ 11",
+        "§ 51"
+      ]
+    },
+    {
+      "id": "§ 56",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "4. Metodološka načela in razmejitev od zablod",
+      "teza": "Dialektična metoda se ostro razmejuje od sofistike in eklekticizma.",
+      "kljucni_pojmi": [
+        "sofistika",
+        "eklekticizem",
+        "bistvene zveze"
+      ],
+      "prepovedane_predpostavke": [
+        "iztrganje ene strani pojava",
+        "mehanično mešanje nasprotnih načel"
+      ],
+      "vzorci_krsitev": [
+        "malo tega in malo onega brez načel",
+        "iztrgano iz konteksta"
+      ],
+      "refs": [
+        "§ 11",
+        "§ 45",
+        "§ 55"
+      ]
+    },
+    {
+      "id": "§ 57",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "4. Metodološka načela in razmejitev od zablod",
+      "teza": "V vsakem sistemu nalog obstaja glavni, odločujoči člen, ki določa premik celotne verige.",
+      "kljucni_pojmi": [
+        "glavni člen",
+        "odločujoči člen",
+        "hierarhija nalog"
+      ],
+      "prepovedane_predpostavke": [
+        "vse naloge so enako pomembne"
+      ],
+      "vzorci_krsitev": [
+        "vse je enako pomembno",
+        "brez prednostne naloge"
+      ],
+      "refs": [
+        "§ 11",
+        "§ 14",
+        "§ 35"
+      ]
+    },
+    {
+      "id": "§ 58",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "4. Metodološka načela in razmejitev od zablod",
+      "teza": "Dialektični čut za novo in obvladovanje vmesnih členov sta nujna pogoja uspešne prakse.",
+      "kljucni_pojmi": [
+        "čut za novo",
+        "vmesni členi",
+        "prehodne oblike"
+      ],
+      "prepovedane_predpostavke": [
+        "preskakovanje nujnih stopenj razvoja",
+        "slepota za zametke novega"
+      ],
+      "vzorci_krsitev": [
+        "preskočiti vse vmesne stopnje",
+        "staro je večno"
+      ],
+      "refs": [
+        "§ 31",
+        "§ 32",
+        "§ 41"
+      ]
+    },
+    {
+      "id": "§ 59",
+      "del": "IV. Gnoseologija doslednega monizma",
+      "poglavje": "4. Metodološka načela in razmejitev od zablod",
+      "teza": "Vse filozofske zablode izvirajo iz absolutizacije ene same strani spoznavnega ali bivanjskega procesa.",
+      "kljucni_pojmi": [
+        "tipologija zablod",
+        "enostranska absolutizacija"
+      ],
+      "prepovedane_predpostavke": [
+        "enostranskost kot metoda"
+      ],
+      "vzorci_krsitev": [
+        "izključno samo en vidik"
+      ],
+      "refs": [
+        "§ 3",
+        "§ 17",
+        "§ 46"
+      ]
+    },
+    {
+      "id": "§ 60",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "1. Narava estetskega in umetniškega odražanja",
+      "teza": "Estetsko ni ne zgolj fizikalna lastnost predmeta ne zgolj subjektivni občutek, temveč objektivno-subjektivno razmerje, nastalo v družbeni praksi.",
+      "kljucni_pojmi": [
+        "estetsko",
+        "objektivno-subjektivno razmerje",
+        "družbena praksa"
+      ],
+      "prepovedane_predpostavke": [
+        "lepota je le v očeh opazovalca",
+        "lepota je nadčasovna onstranska ideja"
+      ],
+      "vzorci_krsitev": [
+        "lepota je zgolj v očeh opazovalca",
+        "o okusih se ne razpravlja",
+        "nadčasovna ideja lepega"
+      ],
+      "refs": [
+        "§ 4",
+        "§ 23",
+        "§ 25"
+      ]
+    },
+    {
+      "id": "§ 61",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "1. Narava estetskega in umetniškega odražanja",
+      "teza": "Umetnost je specifična oblika družbene zavesti, ki bistvo in splošno odraža v čutno-nazorni, konkretni obliki.",
+      "kljucni_pojmi": [
+        "umetnost",
+        "umetniška podoba",
+        "tipizacija",
+        "čutno-nazorno"
+      ],
+      "prepovedane_predpostavke": [
+        "umetnost nima zveze s spoznanjem resničnosti"
+      ],
+      "vzorci_krsitev": [
+        "umetnost nima nobene zveze z resničnostjo",
+        "umetnost je le čista fantazija brez odraza"
+      ],
+      "refs": [
+        "§ 27",
+        "§ 42",
+        "§ 47",
+        "§ 48"
+      ]
+    },
+    {
+      "id": "§ 62",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "1. Narava estetskega in umetniškega odražanja",
+      "teza": "Umetniška vsebina določa umetniško obliko, popolna oblika pa povratno krepi spoznavno in čustveno moč dela.",
+      "kljucni_pojmi": [
+        "umetniška vsebina",
+        "umetniška oblika",
+        "formalizem"
+      ],
+      "prepovedane_predpostavke": [
+        "čista forma brez vsebine",
+        "lartpurlartizem"
+      ],
+      "vzorci_krsitev": [
+        "umetnost zaradi umetnosti",
+        "forma je vse, vsebina ni pomembna",
+        "umetnost ne sme imeti sporočila"
+      ],
+      "refs": [
+        "§ 28",
+        "§ 40"
+      ]
+    },
+    {
+      "id": "§ 63",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "1. Narava estetskega in umetniškega odražanja",
+      "teza": "Menjava umetniških slogov in smeri je zakonit izraz protislovja med novo življenjsko vsebino in staro umetniško obliko.",
+      "kljucni_pojmi": [
+        "umetniški slog",
+        "nova vsebina in stara oblika",
+        "zgodovina umetnosti"
+      ],
+      "prepovedane_predpostavke": [
+        "slogi se menjajo zgolj iz dolgčasa ali kaprice"
+      ],
+      "vzorci_krsitev": [
+        "slogi nastajajo povsem naključno",
+        "umetnost nima zveze z družbenim razvojem"
+      ],
+      "refs": [
+        "§ 27",
+        "§ 34",
+        "§ 40"
+      ]
+    },
+    {
+      "id": "§ 64",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "2. Estetske kategorije protislovja in družbena vloga umetnosti",
+      "teza": "Lepo in vzvišeno sta estetska izraza skladnosti in ustvarjalnega razmaha bitnega.",
+      "kljucni_pojmi": [
+        "lepo",
+        "vzvišeno",
+        "skladna mera"
+      ],
+      "prepovedane_predpostavke": [
+        "lepota je v grdem in razkroju",
+        "vzvišeno je ponižanje človeka pred nadnaravnim"
+      ],
+      "vzorci_krsitev": [
+        "človek je ničevo bitje pred vzvišenim",
+        "razkroj je najvišja lepota"
+      ],
+      "refs": [
+        "§ 30",
+        "§ 38",
+        "§ 60"
+      ]
+    },
+    {
+      "id": "§ 65",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "2. Estetske kategorije protislovja in družbena vloga umetnosti",
+      "teza": "Tragično in komično sta estetski obliki objektivnih družbeno-zgodovinskih protislovij.",
+      "kljucni_pojmi": [
+        "tragično",
+        "komično",
+        "zgodovinsko protislovje"
+      ],
+      "prepovedane_predpostavke": [
+        "tragično je zgolj slepa nesreča",
+        "komično nima družbene vsebine"
+      ],
+      "vzorci_krsitev": [
+        "tragično je le nesmiselno trpljenje",
+        "komično je le prazno zabavljaštvo"
+      ],
+      "refs": [
+        "§ 33",
+        "§ 34",
+        "§ 36"
+      ]
+    },
+    {
+      "id": "§ 66",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "2. Estetske kategorije protislovja in družbena vloga umetnosti",
+      "teza": "Resničnost umetnosti se preverja v družbeni praksi; umetnost ne le odraža svet, temveč ga povratno preobraža.",
+      "kljucni_pojmi": [
+        "umetniška resnica",
+        "naturalizem",
+        "preobrazbena vloga umetnosti"
+      ],
+      "prepovedane_predpostavke": [
+        "naturalistično kopiranje površine",
+        "umetnost ne vpliva na družbo"
+      ],
+      "vzorci_krsitev": [
+        "umetnost je le fotografsko posnemanje",
+        "umetnost ne more vplivati na svet"
+      ],
+      "refs": [
+        "§ 28",
+        "§ 51",
+        "§ 53"
+      ]
+    },
+    {
+      "id": "§ 67",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "3. Razširitev čutnosti, ontološka referenca in formalizacija likovnega jezika",
+      "teza": "Instrumentalna razširitev čutnega spoznanja kakovostno presega biološke pragove receptorjev in odpravlja antropocentrizem.",
+      "kljucni_pojmi": [
+        "instrumenti",
+        "receptorji",
+        "antropocentrizem",
+        "spekter",
+        "čutno spoznavanje"
+      ],
+      "prepovedane_predpostavke": [
+        "človeška čutila so edino merilo realnosti",
+        "kar ni neposredno vidno, ne obstaja"
+      ],
+      "vzorci_krsitev": [
+        "človeško oko je edino merilo",
+        "onkraj čutil ni resničnosti"
+      ],
+      "refs": [
+        "§ 6",
+        "§ 22",
+        "§ 47"
+      ]
+    },
+    {
+      "id": "§ 68",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "3. Razširitev čutnosti, ontološka referenca in formalizacija likovnega jezika",
+      "teza": "Logična zamisljivost ali jezikovna poimenovanost (obstoj de dicto) ne dokazuje objektivnega obstoja v stvarnosti (obstoj de re).",
+      "kljucni_pojmi": [
+        "de re",
+        "de dicto",
+        "nulta stvar",
+        "miselni konstrukt",
+        "referenca"
+      ],
+      "prepovedane_predpostavke": [
+        "kar si lahko zamislimo, mora obstajati",
+        "ontološki dokaz obstoja iz pojma"
+      ],
+      "vzorci_krsitev": [
+        "kar obstaja v mislih, obstaja v resnici",
+        "paralelni svetovi",
+        "transcendentalna bitja"
+      ],
+      "refs": [
+        "§ 20",
+        "§ 41",
+        "§ 51"
+      ]
+    },
+    {
+      "id": "§ 69",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "3. Razširitev čutnosti, ontološka referenca in formalizacija likovnega jezika",
+      "teza": "Likovni jezik sestoji iz atomarnih in spojenih likovnih znakov v notacijskem sistemu, ločenem od likovnega govora kot akta ustvarjanja.",
+      "kljucni_pojmi": [
+        "likovni jezik",
+        "likovni govor",
+        "likovna notacija",
+        "atomarni znaki",
+        "likovni predikati"
+      ],
+      "prepovedane_predpostavke": [
+        "umetnina kot celota je posamezen znak v jeziku",
+        "likovna umetnost nima nobene strukture"
+      ],
+      "vzorci_krsitev": [
+        "celotna slika je en znak",
+        "likovni jezik ne more imeti slovnice"
+      ],
+      "refs": [
+        "§ 26",
+        "§ 61",
+        "§ 62"
+      ]
+    },
+    {
+      "id": "§ 70",
+      "del": "V. Estetika doslednega monizma",
+      "poglavje": "3. Razširitev čutnosti, ontološka referenca in formalizacija likovnega jezika",
+      "teza": "Z omejitvijo pravil estetske hevristike, metodologije in semiotike na končno število korakov nastane formalni algoritem razumevanja umetnine.",
+      "kljucni_pojmi": [
+        "algoritem",
+        "hevristika",
+        "metodologija",
+        "semiotika",
+        "analogon rationis"
+      ],
+      "prepovedane_predpostavke": [
+        "estetika je zgolj iracionalna intuicija brez pravil"
+      ],
+      "vzorci_krsitev": [
+        "umetnosti ni mogoče analizirati",
+        "estetika ne prenese logike"
+      ],
+      "refs": [
+        "§ 49",
+        "§ 50",
+        "§ 61"
+      ]
+    }
+  ]
+}

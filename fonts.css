@@ -46,3 +46,4 @@
   src: url('fonts/jost-latin-400-italic.woff2') format('woff2'),
        url('fonts/jost-latin-400-italic.ttf') format('truetype');
 }
+em, i, .podnaslov { font-style: oblique !important; font-weight: 400 !important; }

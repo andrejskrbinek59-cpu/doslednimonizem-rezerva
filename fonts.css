@@ -47,3 +47,16 @@
        url('fonts/jost-latin-400-italic.ttf') format('truetype');
 }
 em, i, .podnaslov { font-style: oblique !important; font-weight: 400 !important; }
+
+@font-face {
+  font-family: 'Jost';
+  src: url('Jost-Oblique.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Jost';
+  src: url('Jost-Oblique.ttf') format('truetype');
+  font-weight: 400;
+  font-style: oblique;
+}

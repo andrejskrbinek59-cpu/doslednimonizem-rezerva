@@ -1,15 +1,42 @@
-
 @font-face {
   font-family: 'Jost';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
-  src: url('fonts/Jost[wght].ttf');
+  src: url('fonts/jost-cyrillic-400-normal.woff2') format('woff2'),
+       url('fonts/jost-cyrillic-400-normal.woff') format('woff');
 }
 @font-face {
   font-family: 'Jost';
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
-  src: url('fonts/Jost-Italic[wght].ttf');
+  src: url('fonts/jost-cyrillic-400-italic.woff2') format('woff2'),
+       url('fonts/jost-cyrillic-400-italic.woff') format('woff');
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/jost-latin-ext-400-normal.woff2') format('woff2'),
+       url('fonts/jost-latin-ext-400-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: italic;
+  font-weight: 400;
+  src: url('fonts/jost-latin-ext-400-italic.woff2') format('woff2'),
+       url('fonts/jost-latin-ext-400-italic.woff') format('woff');
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/jost-latin-400-normal.woff2') format('woff2'),
+       url('fonts/jost-latin-400-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: italic;
+  font-weight: 400;
+  src: url('fonts/jost-latin-400-italic.woff2') format('woff2'),
+       url('fonts/jost-latin-400-italic.woff') format('woff');
 }

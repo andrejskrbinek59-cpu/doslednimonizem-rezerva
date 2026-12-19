@@ -1,66 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org"
-        xmlns:xhtml="http://w3.org">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://doslednimonizem.org/</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/" />
+    <loc>https://monizem.si/</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/"/>
   </url>
-
   <url>
-    <loc>https://doslednimonizem.org/en/</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/" />
+    <loc>https://monizem.si/en/</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/"/>
   </url>
-
   <url>
-    <loc>https://doslednimonizem.org/slovar-pojmov.html</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/slovar-pojmov.html" />
+    <loc>https://monizem.si/slovar-pojmov.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/slovar-pojmov.html"/>
   </url>
-
   <url>
-    <loc>https://doslednimonizem.org/en/glossary.html</loc>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/slovar-pojmov.html" />
+    <loc>https://monizem.si/en/glossary.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/slovar-pojmov.html"/>
   </url>
-
-  <url>
-    <loc>https://doslednimonizem.org/Metafizika-doslednega-monizma-1-70.pdf</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://doslednimonizem.org/Metaphysics-of-Consistent-Monism-1-70.pdf</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://doslednimonizem.org/monizem_70.json</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
 </urlset>

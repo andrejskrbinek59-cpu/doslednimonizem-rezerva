@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://monizem.si/</loc>
+    <loc>https://doslednimonizem.org/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/"/>
   </url>
   <url>
-    <loc>https://monizem.si/en/</loc>
+    <loc>https://doslednimonizem.org/en/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/"/>
   </url>
   <url>
-    <loc>https://monizem.si/slovar-pojmov.html</loc>
+    <loc>https://doslednimonizem.org/slovar-pojmov.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/slovar-pojmov.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/glossary.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/slovar-pojmov.html"/>
   </url>
   <url>
-    <loc>https://monizem.si/en/glossary.html</loc>
+    <loc>https://doslednimonizem.org/en/glossary.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://monizem.si/slovar-pojmov.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://monizem.si/en/glossary.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://monizem.si/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/slovar-pojmov.html"/>
   </url>
 </urlset>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://sitemaps.org"
+        xmlns:xhtml="http://w3.org">
   <url>
     <loc>https://doslednimonizem.org/</loc>
     <lastmod>2026-12-20</lastmod>
@@ -18,6 +18,22 @@
     <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doslednimonizem.org/"/>
+  </url>
+  <url>
+    <loc>https://doslednimonizem.org/slovar-pojmov.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html"/>
+  </url>
+  <url>
+    <loc>https://doslednimonizem.org/en/glossary.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://doslednimonizem.org/slovar-pojmov.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doslednimonizem.org/en/glossary.html"/>
   </url>
   <url>
     <loc>https://doslednimonizem.org/Metafizika-doslednega-monizma-1-70.pdf</loc>

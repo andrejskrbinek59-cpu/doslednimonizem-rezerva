@@ -13,7 +13,8 @@
         "nestvorenost",
         "neuničljivost",
         "samovzročnost",
-        "causa sui"
+        "causa sui",
+        "fideizem"
       ],
       "prepovedane_predpostavke": [
         "nadnaravni stvarnik",
@@ -42,7 +43,8 @@
         "enotnost sveta",
         "materialnost",
         "substanca",
-        "objektivna realnost"
+        "objektivna realnost",
+        "fideizem"
       ],
       "prepovedane_predpostavke": [
         "več substanc",
@@ -232,7 +234,8 @@
         "čas",
         "objektivnost",
         "razsežnost",
-        "trajanje"
+        "trajanje",
+        "enoglasni relacijski operaterji"
       ],
       "prepovedane_predpostavke": [
         "prazen absolutni prostor brez materije",
@@ -626,7 +629,9 @@
         "družbeni produkt",
         "delo",
         "orodje",
-        "antropogeneza"
+        "antropogeneza",
+        "naravna semantika glasov",
+        "minimalna soglasniška jedra"
       ],
       "prepovedane_predpostavke": [
         "izolirani posameznik razvije razum sam",
@@ -1656,7 +1661,8 @@
         "de dicto",
         "nulta stvar",
         "miselni konstrukt",
-        "referenca"
+        "referenca",
+        "minimalna soglasniška jedra"
       ],
       "prepovedane_predpostavke": [
         "kar si lahko zamislimo, mora obstajati",
@@ -1683,7 +1689,8 @@
         "likovni govor",
         "likovna notacija",
         "atomarni znaki",
-        "likovni predikati"
+        "likovni predikati",
+        "naravna semantika glasov"
       ],
       "prepovedane_predpostavke": [
         "umetnina kot celota je posamezen znak v jeziku",

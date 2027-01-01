@@ -655,11 +655,15 @@
         "jezik",
         "materialna resničnost misli",
         "znak",
-        "pomen"
+        "pomen",
+        "naravna semantika glasov",
+        "enoglasni relacijski operaterji",
+        "minimalna delovna jedra"
       ],
       "prepovedane_predpostavke": [
         "čista misel brez jezika",
-        "jezik kot samozadostna igra brez stika s stvarnostjo"
+        "jezik kot samozadostna igra brez stika s stvarnostjo",
+        "čisti konvencionalizem jezikovnega znaka"
       ],
       "vzorci_krsitev": [
         "čista misel brez besed",
@@ -668,7 +672,9 @@
       ],
       "refs": [
         "§ 20",
-        "§ 25"
+        "§ 22",
+        "§ 25",
+        "§ 69"
       ]
     },
     {
